@@ -6,8 +6,8 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Biblioteca biblioteca = new Biblioteca();
-        biblioteca.agregar("Don Quijote de la Mancha", "Miguel de Cervantes");
-        biblioteca.agregar("La metamorfosis", "Franz Kafka");
+        biblioteca.agregar("Don Quijote de la Mancha", "La celestina");
+        biblioteca.agregar("La metamorfosis", "Bodas de sangre");
         try (Scanner entrada = new Scanner(System.in)) {
             while (true) {
                 System.out.println("\n=== Biblioteca-FP v1.0 ===");
