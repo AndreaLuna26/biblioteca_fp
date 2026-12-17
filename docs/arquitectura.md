@@ -69,3 +69,52 @@ Contendrá las pruebas automatizadas destinadas a verificar el comportamiento de
 Cada módulo tendrá una responsabilidad concreta y evitará asumir funcionalidades que correspondan a otros componentes.
 
 Los tipos de datos proporcionarán las estructuras necesarias, las abstracciones definirán comportamientos compartidos y las utilidades ofrecerán operaciones auxiliares.
+
+## 4. Estructura propuesta del proyecto
+
+La organización inicial del repositorio será la siguiente:
+
+```text
+biblioteca-fp/
+├── docs/
+│   ├── objetivos-requisitos.md
+│   ├── arquitectura.md
+│   └── documentacion-inicial.md
+├── src/
+│   ├── data/
+│   ├── abstractions/
+│   └── utils/
+├── tests/
+├── README.md
+└── .gitignore
+```
+
+Esta estructura es una propuesta inicial y podrá adaptarse al lenguaje y las herramientas utilizadas.
+
+## 5. Relaciones entre módulos
+
+Los módulos estarán relacionados de la siguiente manera:
+
+- Los tipos de datos podrán implementar las abstracciones funcionales correspondientes.
+- Las abstracciones establecerán comportamientos comunes para los diferentes tipos.
+- Las utilidades podrán trabajar con funciones y estructuras proporcionadas por los demás módulos.
+- Las pruebas verificarán individualmente los componentes y sus interacciones.
+
+## 6. Criterios de diseño
+
+La arquitectura seguirá estos principios:
+
+- Separación de responsabilidades.
+- Bajo acoplamiento entre módulos.
+- Alta cohesión de los componentes.
+- Reutilización de funcionalidades.
+- Facilidad para incorporar nuevas abstracciones.
+- Claridad en las interfaces públicas.
+
+## 7. Evolución de la arquitectura
+
+La arquitectura podrá ampliarse conforme se incorporen nuevas funcionalidades. Cualquier modificación deberá mantener la organización general y evitar dependencias innecesarias entre componentes.
+
+## 8. Resultado esperado
+
+Disponer de una arquitectura documentada que sirva como referencia para implementar, probar y mantener Biblioteca FP.
