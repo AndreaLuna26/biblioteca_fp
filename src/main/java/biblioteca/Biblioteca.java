@@ -44,7 +44,7 @@ public class Biblioteca {
 
     private static String validar(String texto) {
         if (texto == null || texto.isBlank()) {
-            throw new IllegalArgumentException("El texto no puede estar vacío.");
+            throw new IllegalArgumentException("El texto tiene que tener contenido.");
         }
         return texto.strip();
     }
