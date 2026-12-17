@@ -11,5 +11,8 @@ public class automatizadas {
             String estado = libro.disponible() ? "Disponible" : "Prestado a " + libro.prestatario();
             System.out.printf("%d | %s | %s | %s%n", libro.id(), libro.titulo(), libro.autor(), estado);
         }
+        System.out.println("prestamo del libro 1 a Juan");
+        System.out.println(biblioteca.prestar(1, "Juan") ? "Préstamo registrado." : "Libro inexistente o no disponible.");
+        System.out.println("prestamo del libro 1 a Pedro");
     }
 }
