@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 
 /** Lógica de negocio del catálogo y los préstamos. */
 public class Biblioteca {
@@ -43,7 +44,7 @@ public class Biblioteca {
 
     private static String validar(String texto) {
         if (texto == null || texto.isBlank()) {
-            throw new IllegalArgumentException("El texto no puede estar vacío.");
+            throw new IllegalArgumentException("El texto tiene que tener contenido.");
         }
         return texto.strip();
     }
